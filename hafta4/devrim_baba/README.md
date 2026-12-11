@@ -75,3 +75,13 @@ Motor dururken veya enerjisi kesilirken ters yönde yüksek bir gerilim oluştur
 ### 4. Optokuplör ne işe yarar?
 
 Optokuplör iki devre arasında doğrudan elektrik bağlantısı olmadan sinyal aktarır. E-Stop sisteminde kontrol devresini motorun güç devresinden ayırmak ve korumak için kullanılabilir.
+
+
+## Wokwi Devre Bağlantıları
+
+## Wokwi Devre Bağlantıları
+
+- Görev 2 - Timer1 PWM: https://wokwi.com/projects/483126476982718465
+- Görev 3 - INT0 E-Stop: https://wokwi.com/projects/483131493562604545
+- Görev 4 - ADC ve Potansiyometre: https://wokwi.com/projects/483131579803799553
+
